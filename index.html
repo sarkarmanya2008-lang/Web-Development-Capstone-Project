@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="craveit..mealit - order food from your favourite restaurants, delivered fast and hot.">
+  <title>craveit..mealit | Food Delivery</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for keyboard / screen reader users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="craveit..mealit home">craveit<span>..mealit</span></a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-buttons">
+        <a href="#contact" class="btn btn-outline">Login</a>
+        <a href="#contact" class="btn btn-solid">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="tag">Fast. Fresh. Hot.</p>
+          <h1>Whatever you crave, <br>we deliver it.</h1>
+          <p>Order from your favourite restaurants and get your meal at your door in 30 minutes or less.</p>
+          <a href="#featured" class="btn btn-solid btn-big">Order Now</a>
+        </div>
+        <img class="hero-img" src="images/hero.svg" alt="Illustration of a delivery scooter carrying a hot meal">
+      </div>
+
+      <!-- Search form -->
+      <div class="container">
+        <form class="search-bar" action="#restaurants" method="get">
+          <label for="location" class="visually-hidden">Your location</label>
+          <input type="text" id="location" name="location" placeholder="Enter your delivery location" required>
+
+          <label for="cuisine" class="visually-hidden">Cuisine</label>
+          <select id="cuisine" name="cuisine">
+            <option>All Categories</option>
+            <option>Pizza</option>
+            <option>Burgers</option>
+            <option>Sushi</option>
+            <option>Indian</option>
+            <option>Chinese</option>
+            <option>Desserts</option>
+          </select>
+
+          <button type="submit" class="btn btn-solid">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="section" id="categories">
+      <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+        <ul class="category-list">
+          <li><a href="#featured"><span class="emoji" aria-hidden="true">🍕</span>Pizza</a></li>
+          <li><a href="#featured"><span class="emoji" aria-hidden="true">🍔</span>Burgers</a></li>
+          <li><a href="#featured"><span class="emoji" aria-hidden="true">🍣</span>Sushi</a></li>
+          <li><a href="#featured"><span class="emoji" aria-hidden="true">🍛</span>Indian</a></li>
+          <li><a href="#featured"><span class="emoji" aria-hidden="true">🍜</span>Chinese</a></li>
+          <li><a href="#featured"><span class="emoji" aria-hidden="true">🍰</span>Desserts</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED ITEMS ================= -->
+    <section class="section section-light" id="featured">
+      <div class="container">
+        <h2 class="section-title">Featured Items</h2>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <img src="images/pizza.svg" alt="Margherita pizza with melted cheese and basil">
+            <div class="card-body">
+              <h3>Margherita Pizza</h3>
+              <p class="muted">Classic tomato, mozzarella and fresh basil.</p>
+              <div class="card-footer">
+                <span class="price">&#8377;249</span>
+                <a href="#" class="btn btn-solid btn-small">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/burger.svg" alt="Double cheese burger with lettuce and tomato">
+            <div class="card-body">
+              <h3>Double Cheese Burger</h3>
+              <p class="muted">Two juicy patties, cheddar and special sauce.</p>
+              <div class="card-footer">
+                <span class="price">&#8377;199</span>
+                <a href="#" class="btn btn-solid btn-small">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/sushi.svg" alt="Platter of assorted salmon and tuna sushi">
+            <div class="card-body">
+              <h3>Salmon Sushi Platter</h3>
+              <p class="muted">Eight pieces of fresh salmon nigiri and rolls.</p>
+              <div class="card-footer">
+                <span class="price">&#8377;449</span>
+                <a href="#" class="btn btn-solid btn-small">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/curry.svg" alt="Bowl of butter chicken curry with naan bread">
+            <div class="card-body">
+              <h3>Butter Chicken</h3>
+              <p class="muted">Creamy tomato gravy served with butter naan.</p>
+              <div class="card-footer">
+                <span class="price">&#8377;329</span>
+                <a href="#" class="btn btn-solid btn-small">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESTAURANTS + FILTERS ================= -->
+    <section class="section" id="restaurants">
+      <div class="container">
+        <h2 class="section-title">Restaurants Near You</h2>
+
+        <div class="restaurant-layout">
+
+          <!-- Filter sidebar (visual only, no JavaScript needed) -->
+          <aside class="filters" aria-label="Restaurant filters">
+            <form action="#restaurants" method="get">
+              <h3>Filters</h3>
+
+              <fieldset>
+                <legend>Cuisine</legend>
+                <ul>
+                  <li><label><input type="checkbox" name="cuisine" value="pizza"> Pizza</label></li>
+                  <li><label><input type="checkbox" name="cuisine" value="burgers"> Burgers</label></li>
+                  <li><label><input type="checkbox" name="cuisine" value="sushi"> Sushi</label></li>
+                  <li><label><input type="checkbox" name="cuisine" value="indian"> Indian</label></li>
+                  <li><label><input type="checkbox" name="cuisine" value="chinese"> Chinese</label></li>
+                </ul>
+              </fieldset>
+
+              <fieldset>
+                <legend>Rating</legend>
+                <ul>
+                  <li><label><input type="radio" name="rating" value="4.5"> 4.5 &amp; above</label></li>
+                  <li><label><input type="radio" name="rating" value="4"> 4.0 &amp; above</label></li>
+                  <li><label><input type="radio" name="rating" value="3"> 3.0 &amp; above</label></li>
+                </ul>
+              </fieldset>
+
+              <fieldset>
+                <legend>Delivery Time</legend>
+                <ul>
+                  <li><label><input type="radio" name="time" value="30"> Under 30 min</label></li>
+                  <li><label><input type="radio" name="time" value="45"> Under 45 min</label></li>
+                </ul>
+              </fieldset>
+
+              <button type="submit" class="btn btn-solid btn-full">Apply Filters</button>
+            </form>
+          </aside>
+
+          <!-- Restaurant cards -->
+          <div class="card-grid restaurant-grid">
+
+            <article class="card">
+              <img src="images/pizza.svg" alt="Front of Pizza Palace restaurant, shown as a pizza illustration">
+              <div class="card-body">
+                <h3>Pizza Palace</h3>
+                <p class="muted">Pizza, Italian</p>
+                <p class="meta"><span class="rating">&#9733; 4.8</span> <span>25 min</span> <span>Free delivery</span></p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/burger.svg" alt="Front of Burger Hub restaurant, shown as a burger illustration">
+              <div class="card-body">
+                <h3>Burger Hub</h3>
+                <p class="muted">Burgers, Fast Food</p>
+                <p class="meta"><span class="rating">&#9733; 4.6</span> <span>30 min</span> <span>&#8377;30 delivery</span></p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/sushi.svg" alt="Front of Sushi World restaurant, shown as a sushi illustration">
+              <div class="card-body">
+                <h3>Sushi World</h3>
+                <p class="muted">Sushi, Japanese</p>
+                <p class="meta"><span class="rating">&#9733; 4.7</span> <span>35 min</span> <span>Free delivery</span></p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/curry.svg" alt="Front of Spice Route restaurant, shown as a curry illustration">
+              <div class="card-body">
+                <h3>Spice Route</h3>
+                <p class="muted">Indian, Curry</p>
+                <p class="meta"><span class="rating">&#9733; 4.5</span> <span>40 min</span> <span>&#8377;20 delivery</span></p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/noodles.svg" alt="Front of Wok Express restaurant, shown as a noodle bowl illustration">
+              <div class="card-body">
+                <h3>Wok Express</h3>
+                <p class="muted">Chinese, Noodles</p>
+                <p class="meta"><span class="rating">&#9733; 4.4</span> <span>28 min</span> <span>Free delivery</span></p>
+              </div>
+            </article>
+
+            <article class="card">
+              <img src="images/dessert.svg" alt="Front of Sweet Tooth restaurant, shown as a cake illustration">
+              <div class="card-body">
+                <h3>Sweet Tooth</h3>
+                <p class="muted">Desserts, Bakery</p>
+                <p class="meta"><span class="rating">&#9733; 4.9</span> <span>20 min</span> <span>&#8377;25 delivery</span></p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OFFERS ================= -->
+    <section class="section section-pink" id="offers">
+      <div class="container">
+        <h2 class="section-title">Promo Offers</h2>
+        <ul class="offer-list">
+          <li><span class="emoji" aria-hidden="true">🎉</span> Get 30% OFF on your first order!</li>
+          <li><span class="emoji" aria-hidden="true">🛵</span> Free delivery on orders above &#8377;499</li>
+          <li><span class="emoji" aria-hidden="true">🍔</span> Buy 1 Get 1 Free on burgers every Friday</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="card-grid three-col">
+
+          <article class="review">
+            <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>craveit..mealit makes ordering so easy. My food always arrives hot and on time!</blockquote>
+            <p class="reviewer">Sarah M.</p>
+          </article>
+
+          <article class="review">
+            <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <blockquote>Great choice of restaurants and amazing offers. Highly recommended!</blockquote>
+            <p class="reviewer">James L.</p>
+          </article>
+
+          <article class="review">
+            <p class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+            <blockquote>Super user-friendly app and the customer support is fantastic.</blockquote>
+            <p class="reviewer">Priya S.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT FORM ================= -->
+    <section class="section section-light" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-text">
+          <h2 class="section-title left">Get in Touch</h2>
+          <p>Have a question, feedback, or want to partner your restaurant with craveit..mealit? Send us a message and we will reply within 24 hours.</p>
+          <ul class="contact-info">
+            <li>Email: hello@craveit.example</li>
+            <li>Phone: +91 98765 43210</li>
+            <li>Open daily, 8 AM &ndash; 11 PM</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>General question</option>
+            <option>Order issue</option>
+            <option>Partner with us</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+
+          <button type="submit" class="btn btn-solid btn-full">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-col">
+        <a href="#home" class="logo logo-light">craveit<span>..mealit</span></a>
+        <p>Delicious food, delivered to you.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <ul class="social-list">
+          <!-- Facebook icon -->
+          <li>
+            <a href="#" aria-label="craveit..mealit on Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.7V14h2.7v8h3.1z"/></svg>
+            </a>
+          </li>
+          <!-- Instagram icon -->
+          <li>
+            <a href="#" aria-label="craveit..mealit on Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <!-- Twitter / X icon -->
+          <li>
+            <a href="#" aria-label="craveit..mealit on X">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-6.6 7.5L21.700 21h-6l-4.700-6.100L5.600 21h-3l7-8L2.300 3h6.100l4.200 5.600L17.500 3zm-1 16.200h1.700L7.600 4.700H5.800l10.700 14.500z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="copyright">&copy; 2026 craveit..mealit. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
